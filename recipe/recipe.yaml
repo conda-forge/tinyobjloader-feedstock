@@ -32,8 +32,7 @@ outputs:
         - cmake
         - ninja
       run_exports:
-        # See https://github.com/conda-forge/tinyobjloader-feedstock/issues/6
-        - libtinyobjloader ==${{ version }}
+        - ${{ pin_subpackage('libtinyobjloader', upper_bound='x.x.x') }}
     tests:
       - package_contents:
           include:
